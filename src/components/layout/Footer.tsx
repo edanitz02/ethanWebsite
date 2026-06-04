@@ -16,7 +16,7 @@ export function Footer() {
 
         <div className="flex items-center gap-6">
           <Link
-            href="https://github.com/ethandanitz"
+            href="https://github.com/edanitz02"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)] transition-colors"
@@ -24,7 +24,7 @@ export function Footer() {
             GitHub
           </Link>
           <Link
-            href="https://linkedin.com/in/ethandanitz"
+            href="https://linkedin.com/in/ethan-danitz-18117a2a2"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)] transition-colors"

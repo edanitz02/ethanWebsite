@@ -21,9 +21,7 @@ export function Nav() {
       <header
         className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 h-16"
         style={{
-          backgroundColor: "color-mix(in srgb, var(--color-cream) 80%, transparent)",
-          backdropFilter: "blur(12px)",
-          WebkitBackdropFilter: "blur(12px)",
+          backgroundColor: "rgba(250, 250, 247, 0.92)",
           borderBottom: "1px solid color-mix(in srgb, var(--color-ink) 8%, transparent)",
         }}
       >

@@ -19,7 +19,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ delay: index * 0.1, duration: 0.55, ease: "easeOut" }}
-      whileHover={{ boxShadow: "0 12px 36px color-mix(in srgb, var(--color-indigo) 14%, transparent)", y: -4 }}
+      whileHover={{ boxShadow: "0 12px 36px rgba(79, 70, 229, 0.14)", y: -4 }}
     >
       {/* Image / placeholder */}
       <div

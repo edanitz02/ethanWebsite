@@ -13,26 +13,26 @@ export interface Composition {
 export const compositions: Composition[] = [
   {
     id: "composition-1",
-    title: "Your First Composition",
-    instrumentation: "String Quartet",
+    title: "Voyage to the Sun Monarch",
+    instrumentation: "Ensemble Quartet",
     description:
-      "Replace with your program notes. What inspired this piece? What emotions or ideas does it explore? What's the structure? Write as if you're introducing the work to an audience.",
+      "Inspired by the unique instrumentation of Hub New Music, this piece brought together musical complexity with the nostalgia of college as I utilized works from my college life.",
     year: 2025,
     duration: "0:00",
-    audioUrl: "/assets/audio/piece-one.mp3",
-    scoreUrl: "/assets/scores/piece-one.pdf",
-    premiereInfo: "Add premiere information here, e.g., premiered by the Gonzaga Chamber Orchestra, 2024.",
+    audioUrl: "/assets/audio/VttSM.mp3",
+    scoreUrl: "/assets/scores/VoyageToTheSunMonarch.pdf",
+    premiereInfo: "premiered by Hub New Music, November 2025, in the Myrtle Woldson Performing Arts Center",
   },
   {
     id: "composition-2",
-    title: "Your Second Composition",
+    title: "3rd Doubling",
     instrumentation: "Full Orchestra",
     description:
-      "Another composition description. Include details about the instrumentation, form, and any programmatic elements.",
+      "My final composition in orchestration class where I practiced using the techniques I learned, and inspired by a sound walk, found the beauty of the sounds less heard.",
     year: 2024,
     duration: "0:00",
-    audioUrl: "",
-    scoreUrl: "",
+    audioUrl: "/assets/audio/3D.mp3",
+    scoreUrl: "/assets/scores/3D.pdf",
     premiereInfo: "",
   },
 ]

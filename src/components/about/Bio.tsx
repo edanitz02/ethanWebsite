@@ -32,25 +32,22 @@ export function Bio() {
       {/* Bio text */}
       <div className="space-y-4 text-[var(--color-muted)] leading-relaxed">
         <p>
-          Hey — I&apos;m Ethan. I just graduated from{" "}
+          Hey — I'm Ethan. I just graduated from{" "}
           <strong className="text-[var(--color-ink)] font-semibold">Gonzaga University</strong> with
-          a degree in Computer Science, and I have a slightly unusual double life: I write software
+          a degree in Computer Science, and I have a double life: I write software
           and I write music.
         </p>
         <p>
-          On the engineering side, I&apos;m drawn to{" "}
-          <strong className="text-[var(--color-ink)] font-semibold">
-            [your interest here — e.g., systems programming, distributed systems, web development]
-          </strong>
-          . I care about building things that are fast, well-structured, and worth using.
+          On the science side, I'm drawn to IT, databases, machine learning, and networks. 
+          I care about building things that are fast, well-structured, and worth using.
         </p>
         <p>
-          On the music side, I compose orchestral and chamber works. There&apos;s more overlap
+          On the music side, I compose orchestral and unique ensemble works. There's more overlap
           between the two than people expect — both are fundamentally about structure, abstraction,
           and the careful management of complexity.
         </p>
         <p>
-          I&apos;m currently looking for my first full-time role. If something in my{" "}
+          I'm currently looking for internships and summer work. If something in my{" "}
           <a
             href="/projects"
             className="text-[var(--color-indigo)] hover:underline font-medium"
@@ -64,7 +61,7 @@ export function Bio() {
           >
             compositions
           </a>{" "}
-          catches your eye, I&apos;d love to talk.
+          catches your eye, I'd love to talk.
         </p>
       </div>
     </div>
